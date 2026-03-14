@@ -19,3 +19,7 @@ function multiply (number1, number2) {
 function divide (number1, number2) {
     return number1 / number2;
 }
+
+function operate (operator, number1, number2) {
+    operator(number1, number2);
+}
