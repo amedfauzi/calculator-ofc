@@ -25,5 +25,3 @@ A simple calculator built with **JavaScript** as part of my learning process.
 - Practice JavaScript fundamentals
 - Learn DOM manipulation
 - Understand basic calculator logic
-
-## Author
